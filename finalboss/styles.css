@@ -1,0 +1,311 @@
+/* Index - CSS */
+
+/* styles.css — simplified & organized for Dongallo Rental dashboard */
+
+/* ---------- Variables & Reset ---------- */
+:root{
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent-1: #2563eb;
+  --accent-2: #06b6d4;
+  --shadow: 0 6px 18px rgba(15,23,42,0.06);
+  --radius: 12px;
+  --gap: 18px;
+  --max-width: 1100px;
+
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html,body { height: 100%; }
+body{
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.45;
+  font-size: 15px;
+}
+
+/* ---------- Header ---------- */
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 24px;
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  color: #fff;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.brand { display:flex; gap:12px; align-items:center; }
+.logo{
+  width:48px; height:48px; border-radius:10px;
+  display:flex; align-items:center; justify-content:center;
+  background: rgba(255,255,255,0.12); font-weight:700;
+}
+.header-title { margin: 0; font-size: 20px; }
+.header-lead { margin: 0; font-size: 13px; opacity: .95; }
+
+/* ---------- Layout ---------- */
+main{
+  max-width: var(--max-width);
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--gap);
+}
+
+/* Convenient column helpers */
+.span-4 { grid-column: span 4; }
+.span-8 { grid-column: span 8; }
+.span-12 { grid-column: span 12; }
+
+/* ---------- Card ---------- */
+.card{
+  background: var(--card);
+  padding: 18px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: block;
+}
+
+/* Headings inside cards */
+.card h2{
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ---------- Small components ---------- */
+.stats { display:flex; gap:12px; }
+.stat{
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(180deg,#fff,#fbfdff);
+}
+.stat h3 { margin: 0; font-size: 20px; }
+.stat p { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+
+.pill{
+  display:inline-block;
+  padding:6px 10px;
+  border-radius: 999px;
+  background:#f1f5f9;
+  font-size:13px;
+}
+
+/* ---------- Tables ---------- */
+.table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 14px;
+}
+.table th, .table td{
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #eef2ff;
+  vertical-align: middle;
+}
+.table th{
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+}
+
+/* Small utility */
+.center { text-align: center; }
+.muted { color: var(--muted); }
+
+/* ---------- Footer ---------- */
+footer.site-footer{
+  max-width: var(--max-width);
+  margin: 32px auto;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ---------- Responsiveness ---------- */
+@media (max-width: 900px){
+  .span-4, .span-8 { grid-column: span 12; }
+  header { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .stats { flex-direction: column; }
+}
+
+/* ---------- Accessibility / small screens ---------- */
+/* Improve tap targets on mobile */
+.table th, .table td { padding: 14px 12px; }
+
+/* ---------- Optional style adjustments you may remove ---------- */
+/* ensures h2 inline styles in HTML don't break spacing */
+.card h2[style] { margin-bottom: 12px; }
+
+/* Login - CSS */
+
+/* styles.css — simplified & organized for Dongallo Rental dashboard */
+
+/* ---------- Variables & Reset ---------- */
+:root{
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent-1: #2563eb;
+  --accent-2: #06b6d4;
+  --shadow: 0 6px 18px rgba(15,23,42,0.06);
+  --radius: 12px;
+  --gap: 18px;
+  --max-width: 1100px;
+
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html,body { height: 100%; }
+body{
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.45;
+  font-size: 15px;
+}
+
+/* ---------- Header ---------- */
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 24px;
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  color: #fff;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.brand { display:flex; gap:12px; align-items:center; }
+.logo{
+  width:48px; height:48px; border-radius:10px;
+  display:flex; align-items:center; justify-content:center;
+  background: rgba(255,255,255,0.12); font-weight:700;
+}
+.header-title { margin: 0; font-size: 20px; }
+.header-lead { margin: 0; font-size: 13px; opacity: .95; }
+
+/* ---------- Layout ---------- */
+main{
+  max-width: var(--max-width);
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--gap);
+}
+
+/* Convenient column helpers */
+.span-4 { grid-column: span 4; }
+.span-8 { grid-column: span 8; }
+.span-12 { grid-column: span 12; }
+
+/* ---------- Card ---------- */
+.card{
+  background: var(--card);
+  padding: 18px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: block;
+}
+
+/* Headings inside cards */
+.card h2{
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ---------- Small components ---------- */
+.stats { display:flex; gap:12px; }
+.stat{
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(180deg,#fff,#fbfdff);
+}
+.stat h3 { margin: 0; font-size: 20px; }
+.stat p { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+
+.pill{
+  display:inline-block;
+  padding:6px 10px;
+  border-radius: 999px;
+  background:#f1f5f9;
+  font-size:13px;
+}
+
+/* ---------- Tables ---------- */
+.table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 14px;
+}
+.table th, .table td{
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #eef2ff;
+  vertical-align: middle;
+}
+.table th{
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+}
+
+/* Small utility */
+.center { text-align: center; }
+.muted { color: var(--muted); }
+
+/* ---------- Footer ---------- */
+footer.site-footer{
+  max-width: var(--max-width);
+  margin: 32px auto;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ---------- Responsiveness ---------- */
+@media (max-width: 900px){
+  .span-4, .span-8 { grid-column: span 12; }
+  header { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .stats { flex-direction: column; }
+}
+
+/* ---------- Accessibility / small screens ---------- */
+/* Improve tap targets on mobile */
+.table th, .table td { padding: 14px 12px; }
+
+/* ---------- Optional style adjustments you may remove ---------- */
+/* ensures h2 inline styles in HTML don't break spacing */
+.card h2[style] { margin-bottom: 12px; }
